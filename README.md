@@ -14,7 +14,7 @@ DummyJSON Productos: https://dummyjson.com/products
 
 ## Proyecto desplegado
 
-aun no hay 
+[link roastLab](https://roastlab.site/t3_act8_eq02/)
 
 ## Ejecutar en local
 

@@ -26,7 +26,7 @@ export default function Sidebar({ activeView, onNavigate, user, onLogout }) {
       <div className="sidebar-brand">RoastLab</div>
 
       <nav className="sidebar-nav" aria-label="Menú principal">
-        <p className="sidebar-label">Menú principal</p>
+        <p className="sidebar-label">Menú </p>
         {NAV_ITEMS.map(({ id, label, Icon }) => (
           <button
             key={id}
