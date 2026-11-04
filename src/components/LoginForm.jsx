@@ -48,7 +48,7 @@ export default function LoginForm({ onLogin }) {
   return (
     <form className="login-form" onSubmit={handleSubmit} noValidate>
       <p className="login-eyebrow">Bienvenido de nuevo</p>
-      <h1 className="login-title">Iniciar sesión</h1>
+      <h1 className="login-title"> Hola Iniciar sesión</h1>
 
       {formError && (
         <div className="form-alert" role="alert">
